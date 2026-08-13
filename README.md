@@ -189,7 +189,7 @@ Add screenshots of:
 
 ## 👩‍💻 Author
 
-**Sinchana L Gowda**
+**Aishwarya**
 
 Aspiring AI/ML Engineer | Data Analytics Enthusiast | Smart Agriculture Solutions Developer
 
